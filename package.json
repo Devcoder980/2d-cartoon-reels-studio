@@ -1,0 +1,32 @@
+{
+  "name": "animation-studio",
+  "version": "1.0.0",
+  "description": "2D SVG Character Animation & Automated Reels Studio powered by Remotion, TypeScript, and Edge-TTS/FFmpeg",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "render": "remotion render src/index.ts CartoonReel output/cartoon-reel.mp4",
+    "render:coding": "remotion render src/index.ts CodingStoryReel output/coding-story-reel.mp4",
+    "render:mom": "remotion render src/index.ts MomVsDeveloperReel output/mom-vs-developer-reel.mp4",
+    "generate:voice": "python scripts/generate_voices.py",
+    "generate:coding": "python scripts/generate_voices.py --input stories/coding-story.json --output-json src/coding-story.generated.json --audio-subdir coding-story",
+    "generate:mom": "python scripts/generate_voices.py --input stories/mom-vs-developer.json --output-json src/mom-vs-developer.generated.json --audio-subdir mom-vs-dev",
+    "render:full": "npm run generate:voice && npm run render",
+    "render:coding:full": "npm run generate:coding && npm run render:coding",
+    "render:mom:full": "npm run generate:mom && npm run render:mom"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/media": "4.0.548",
+    "@remotion/transitions": "4.0.548",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.9.0"
+  }
+}

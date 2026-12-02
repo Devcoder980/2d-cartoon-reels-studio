@@ -1,0 +1,25 @@
+# Dependencies & Build Artifacts
+node_modules/
+.remotion/
+build/
+dist/
+*.log
+
+# Local Environment Secrets
+.env
+.env.*
+!.env.example
+
+# Rendered Videos (generated locally via npm run render*)
+output/*.mp4
+output/*.webm
+output/*.mov
+
+# Python Cache
+__pycache__/
+*.pyc
+.venv/
+
+# OS Files
+.DS_Store
+Thumbs.db

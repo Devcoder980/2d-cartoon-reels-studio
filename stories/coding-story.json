@@ -1,0 +1,54 @@
+{
+  "title": "Coding Ki Power",
+  "subtitle": "Code Se Kya Ban Sakta Hai?",
+  "scenes": [
+    {
+      "scene": 1,
+      "duration": 5.5,
+      "background": "street",
+      "character": "girl",
+      "emotion": "sad",
+      "dialogue": "भैया, लोग कहते हैं कोडिंग बहुत मुश्किल है, क्या मैं कभी ऐप या गेम बना पाऊंगी?",
+      "animation": "walking",
+      "camera": "slow_zoom",
+      "subtitles": true,
+      "callout": "❓ क्या Coding सच में मुश्किल है?"
+    },
+    {
+      "scene": 2,
+      "duration": 5.8,
+      "background": "home",
+      "character": "boy",
+      "emotion": "talking",
+      "dialogue": "अरे अनन्या! कोडिंग कोई रट्टा नहीं है, बस कंप्यूटर को अपनी भाषा में स्टेप बाय स्टेप समझाना है!",
+      "animation": "talking",
+      "camera": "pan_right",
+      "subtitles": true,
+      "callout": "💡 Step-by-Step Logic = Coding"
+    },
+    {
+      "scene": 3,
+      "duration": 6.2,
+      "background": "office",
+      "character": "father",
+      "emotion": "happy",
+      "dialogue": "सही कहा! आज कोडिंग से तुम वेबसाइट, मोबाइल ऐप, गेम, और खुद का कार्टून स्टूडियो भी बना सकती हो!",
+      "animation": "talking",
+      "camera": "dramatic_zoom",
+      "subtitles": true,
+      "callout": "🚀 Web • App • Game • AI"
+    },
+    {
+      "scene": 4,
+      "duration": 6.0,
+      "background": "home",
+      "character": "mother",
+      "emotion": "happy",
+      "dialogue": "वाह! मतलब सिर्फ एक लैपटॉप और कोडिंग से, घर बैठे दुनिया बदलने वाली चीज़ें बन सकती हैं!",
+      "animation": "celebrating",
+      "camera": "slow_zoom_out",
+      "subtitles": true,
+      "callout": "💻 आज ही Coding शुरू करें!"
+    }
+  ]
+}

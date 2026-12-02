@@ -1,0 +1,50 @@
+{
+  "title": "Code Se Cartoon Reel",
+  "subtitle": "SVG + Remotion + Edge-TTS",
+  "scenes": [
+    {
+      "scene": 1,
+      "duration": 5.5,
+      "background": "home",
+      "character": "boy",
+      "emotion": "happy",
+      "dialogue": "मम्मी! अब महंगे AI क्रेडिट्स नहीं, मैं खुद के कोड से कार्टून रील्स बनाऊंगा!",
+      "animation": "talking",
+      "camera": "slow_zoom",
+      "subtitles": true
+    },
+    {
+      "scene": 2,
+      "duration": 5.2,
+      "background": "home",
+      "character": "mother",
+      "emotion": "angry",
+      "dialogue": "क्या?! कोडिंग से कार्टून?! तुम्हें पता है लोग क्या कहेंगे?!",
+      "animation": "talking",
+      "camera": "dramatic_zoom",
+      "subtitles": true
+    },
+    {
+      "scene": 3,
+      "duration": 5.8,
+      "background": "office",
+      "character": "father",
+      "emotion": "surprised",
+      "dialogue": "अरे सुनिए! अपने बेटे का पहला रील तो देखिए, एक दिन में दस लाख व्यूज़ आ गए!",
+      "animation": "talking",
+      "camera": "pan_right",
+      "subtitles": true
+    },
+    {
+      "scene": 4,
+      "duration": 6.0,
+      "background": "street",
+      "character": "girl",
+      "emotion": "happy",
+      "dialogue": "वाह भैया! बिना एक भी रुपया खर्च किए, सिर्फ SVG और Remotion से कमाल कर दिया!",
+      "animation": "celebrating",
+      "camera": "slow_zoom_out",
+      "subtitles": true
+    }
+  ]
+}
